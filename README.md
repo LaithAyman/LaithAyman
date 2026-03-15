@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Leonidas
 
-<!--
-**LaithAyman/LaithAyman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student building toward a strong career in full stack development, data analysis, data science, and Python.
 
-Here are some ideas to get you started:
+## What I’m working on
+- Building a portfolio website to showcase my projects and skills
+- Growing my GitHub with real projects and clean documentation
+- Strengthening my skills in web development, Python, data analysis, and software engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills I’m focusing on
+- Full Stack Development
+- Python
+- Data Analysis
+- Data Science
+- SQL
+- Git and GitHub
+
+## Goals
+- Build and deploy a professional portfolio website
+- Create strong public projects that reflect real skills
+- Graduate with a body of work that represents me clearly
